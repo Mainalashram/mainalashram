@@ -27,6 +27,7 @@
 * **[Future Builders Platform](https://futurebuilders.com.tr)** - منصة تعليمية متكاملة لخدمات الطلاب.
 * **[Ataket E-Commerce](https://github.com/Mainalashram/E-CommerceSystem)** - نظام تجارة إلكترونية متكامل بـ PHP.
 * **[Professional CV](https://github.com/Mainalashram/Professional-CV)** - <span dir="rtl">سيرتي الذاتية كموقع Laravel بثلاث لغات، مع لوحة تحكم وملف PDF.</span>
+* **[MERN Auth System](https://github.com/Mainalashram/mern-educational-auth)** - <span dir="rtl">نظام تسجيل ودخول آمن بـ React وNode.js وMongoDB، مع اختبارات تلقائية.</span>
 
 ---
 
