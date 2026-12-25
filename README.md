@@ -26,7 +26,7 @@
 ### 📂 Featured Projects
 * **[Future Builders Platform](https://futurebuilders.com.tr)** - منصة تعليمية متكاملة لخدمات الطلاب.
 * **[Ataket E-Commerce](https://github.com/Mainalashram/E-CommerceSystem)** - نظام تجارة إلكترونية متكامل بـ PHP.
-* **[MERN Auth System](https://github.com/Mainalashram/mern-educational-auth)** - نظام مصادقة متطور بـ MERN Stack.
+* **[Professional CV](https://github.com/Mainalashram/Professional-CV)** - سيرتي الذاتية كموقع Laravel بثلاث لغات، مع لوحة تحكم وملف PDF.
 
 ---
 
